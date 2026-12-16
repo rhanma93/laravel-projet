@@ -1,7 +1,7 @@
 <x-layout title="Présentation - GameZone">
     <h1>Présentation</h1>
     <p>Découvre qui nous sommes et ce que tu trouveras sur GameZone.</p>
-
+</br>
     <div class="article">
         <h2>Qui sommes-nous ?</h2>
         <p>
