@@ -21,6 +21,9 @@
             <x-nav-link :href="route('articles.index')" :active="request()->routeIs('articles.index')">
                 Actualités
             </x-nav-link>
+            <x-nav-link :href="route('presentation')" :active="request()->routeIs('presentation')">
+                Présentation
+            </x-nav-link>
         </nav>
     </div>
 </header>
