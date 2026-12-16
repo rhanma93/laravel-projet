@@ -382,7 +382,18 @@ nav a.active {
     border-radius: 9px;
 }
 
-.hero p {
+.hero2 {
+    text-align: center;
+    padding: 20px 15px;
+    margin-bottom: 15px;
+
+    background-color: rgba(24, 24, 24, 0.85);
+    border: 1px solid #383838;
+    border-radius: 9px;
+}
+
+.hero p, .hero2 h2 {
     font-size: 18px;
+    margin-top: 0;
     margin-bottom: 0;
 }

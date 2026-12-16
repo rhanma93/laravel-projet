@@ -4,7 +4,9 @@
         <p>Retrouvez les dernières actualités du jeu vidéo.</p>
     </div>
 
-    <h2>Derniers articles</h2>
+    <div class="hero2">
+        <h2>Articles les plus récents</h2>
+    </div>
 
     <div class="articles">
         @forelse($articles as $article)
