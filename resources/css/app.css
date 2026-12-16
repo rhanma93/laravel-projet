@@ -362,3 +362,8 @@ footer p {
         padding: 18px;
     }
 }
+
+nav a.active {
+    color: #b9a0e8;
+    font-weight: 600;
+}
