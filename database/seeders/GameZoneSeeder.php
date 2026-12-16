@@ -29,11 +29,11 @@ class GameZoneSeeder extends Seeder
                 'content' => "Voici un deuxième article de démonstration !\n\nLorem ipsum",
                 'image_url' => 'https://static.fnac-static.com/multimedia/Images/FD/Comete/135576/CCP_IMG_1200x800/1778074.jpg',
             ],
-            [
+                        [
                 'title' => 'Le jeu indépendant à découvrir',
                 'excerpt' => 'Les créations indépendantes réservent souvent de belles surprises.',
                 'content' => "Chants of Sennaar est un jeu vidéo d'aventure et de réflexion français sorti le 5 septembre 2023, développé par le studio toulousain Rundisc (Julien Moya et Thomas Panuel) et édité par Focus Entertainment. Inspiré du mythe de la tour de Babel, il met en scène un personnage muet qui doit déchiffrer des langues fictives pour rétablir le lien entre les peuples d'une immense tour.",
-                'image_url' => 'https://img.20mn.fr/NzqPq6sqSUSkyNtQuCsaZik/1444x920_chants-of-sennaar-e',
+                'image_url' => '/images/chants-of-sennaar.webp',
             ],
         ];
 

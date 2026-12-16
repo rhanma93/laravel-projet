@@ -1,6 +1,6 @@
 <x-layout :title="$article->title . ' - GameZone'">
     <p><a href="{{ route('articles.index') }}">← Retour aux actualités</a></p>
-
+</br>
     <div class="article">
         <h1>{{ $article->title }}</h1>
         <p class="info">{{ $article->category?->name ?? 'Gaming' }} - Publié le {{ $article->published_at?->format('d/m/Y à H:i') }}</p>
