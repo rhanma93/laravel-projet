@@ -1,6 +1,8 @@
 <x-layout title="GameZone - Accueil">
-    <h1>Bienvenue sur GameZone !</h1>
-    <p>Retrouvez les dernières actualités du jeu vidéo.</p>
+    <div class="hero">
+        <h1>Bienvenue sur GameZone !</h1>
+        <p>Retrouvez les dernières actualités du jeu vidéo.</p>
+    </div>
 
     <h2>Derniers articles</h2>
 
@@ -22,5 +24,5 @@
         @endforelse
     </div>
 
-    <p><a href="{{ route('articles.index') }}">Voir tous les articles...</a></p>
+    <p><a href="{{ route('articles.index') }}">Voir tous les articles</a></p>
 </x-layout>

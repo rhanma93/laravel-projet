@@ -10,7 +10,7 @@ class ArticleController extends Controller
     public function home(): View
     {
         $articles = Article::published()->with('category')
-            ->latest('published_at')->take(6)->get();
+            ->latest('published_at')->take(3)->get();
 
         return view('home', compact('articles'));
     }

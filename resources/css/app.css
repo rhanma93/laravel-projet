@@ -367,3 +367,22 @@ nav a.active {
     color: #b9a0e8;
     font-weight: 600;
 }
+
+/* =====================================
+   BANDEAU D'ACCUEIL
+===================================== */
+
+.hero {
+    text-align: center;
+    padding: 70px 25px;
+    margin-bottom: 20px;
+
+    background-color: rgba(24, 24, 24, 0.85);
+    border: 1px solid #383838;
+    border-radius: 9px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 0;
+}
