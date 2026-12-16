@@ -20,7 +20,7 @@ class GameZoneSeeder extends Seeder
             [
                 'title' => 'Les sorties gaming à surveiller cette semaine',
                 'excerpt' => 'Un aperçu des jeux qui pourraient retenir l’attention des joueurs.',
-                'content' => "Bienvenue sur GameZone !\n\nLorem ipsum",
+                'content' => "Bienvenue sur GameZone !\n\nPour la semaine du 14 au 20 décembre 2026 (post-Game Awards, donc assez calme en gros lancements inédits), la sortie phare en France est Silver Palace, un action-RPG en monde ouvert free-to-play disponible sur PC, PS5, iOS et Android",
                 'image_url' => 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200',
             ],
             [
