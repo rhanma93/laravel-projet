@@ -14,11 +14,14 @@
     </div>
 
     @if($related->isNotEmpty())
+</br>
+    <div class="article">
         <h2>À lire aussi</h2>
         <ul>
             @foreach($related as $item)
                 <li><a href="{{ route('articles.show', $item->slug) }}">{{ $item->title }}</a></li>
             @endforeach
         </ul>
+    </div>
     @endif
 </x-layout>
