@@ -22,6 +22,7 @@
             et les dernières sorties du moment.
         </p>
     </div>
+    <br>
 
     <p><a href="{{ route('articles.index') }}">Voir les actualités</a></p>
 </x-layout>
